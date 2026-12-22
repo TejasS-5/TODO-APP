@@ -3,7 +3,7 @@ import AddTodo from "./components/AddTodo";
 import TodoItems from "./components/TodoItems";
 import "./App.css";
 import { useState } from "react";
-import WelcomeMessage from "./components/welcomeMessage";
+import WelcomeMessage from "./components/WelcomeMessage";
 
 function App() {
   const [todoItems, settodoItems] = useState([]);
