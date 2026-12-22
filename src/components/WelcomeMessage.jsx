@@ -1,4 +1,4 @@
-import styles from "./WelcomeMessage.module.css";
+import WelcomeMessage from "./components/WelcomeMessage";
 
 const WelcomeMessage = (todoItems) => {
   return (
